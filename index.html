@@ -775,8 +775,8 @@
                         <tr>
                             <th>Ticket</th>
                             <th class="hide-mobile">Data</th>
-                            <th>Equipamento</th>
-                            <th class="hide-mobile col-center">N. Série</th>
+                            <th class="hide-mobile">Equipamento</th>
+                            <th class="col-center">N. Série</th>
                             <th class="hide-mobile">Balcão</th>
                             <th class="hide-mobile">Contacto</th>
                             <th class="col-center">Estado</th>
@@ -1685,8 +1685,8 @@
                     return '<tr onclick="openTicketDetail(\'' + String(t.id).replace(/'/g,"\\'") + '\')">' +
                         '<td><span class="ticket-id">' + t.id + '</span>' + noteBadge(t.nSerie) + '</td>' +
                         '<td class="hide-mobile"><span class="ticket-date">' + (t.data || '—') + '</span></td>' +
-                        '<td><span class="ticket-equip">' + equipName + '</span></td>' +
-                        '<td class="hide-mobile col-center"><span class="ticket-ns">' + (t.nSerie || '—') + '</span></td>' +
+                        '<td class="hide-mobile"><span class="ticket-equip">' + equipName + '</span></td>' +
+                        '<td class="col-center"><span class="ticket-ns">' + (t.nSerie || '—') + '</span></td>' +
                         '<td class="hide-mobile"><span class="ticket-balcao">' + (t.orgao || '—') + '</span></td>' +
                         '<td class="hide-mobile"><span class="ticket-contacto">' + (t.contacto || '—') + '</span></td>' +
                         '<td class="col-center"><span class="pill" style="color: ' + s.color + '; background: ' + s.color + '1a; border-color: ' + s.color + '40;"><span class="pill-dot" style="background: ' + s.color + ';"></span>' + s.name + '</span></td>' +
